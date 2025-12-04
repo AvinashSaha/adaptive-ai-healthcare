@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "src_001",
+      "title": "Sleep Quality and Duration: Consensus Recommendations",
+      "authors": "American Academy of Sleep Medicine",
+      "year": 2023,
+      "journal": "Sleep Health Journal"
+    },
+    {
+      "id": "src_002",
+      "title": "Nutrient-Dense Diet Patterns for Optimal Health",
+      "authors": "Harvard T.H. Chan School of Public Health",
+      "year": 2023,
+      "journal": "The Nutrition Source"
+    },
+    {
+      "id": "src_003",
+      "title": "Plant-Based vs. Omnivorous Diets: Hydration and Electrolyte Considerations",
+      "authors": "Academy of Nutrition and Dietetics",
+      "year": 2022,
+      "journal": "Journal of the Academy of Nutrition and Dietetics"
+    },
+    {
+      "id": "src_004",
+      "title": "Stress Management Techniques: Evidence-Based Approaches",
+      "authors": "Mayo Clinic Staff",
+      "year": 2023,
+      "journal": "Mayo Clinic Proceedings"
+    },
+    {
+      "id": "src_005",
+      "title": "Iron Absorption: Dietary Factors and Bioavailability",
+      "authors": "World Health Organization",
+      "year": 2022,
+      "journal": "WHO Nutrition Guidelines"
+    },
+    {
+      "id": "src_006",
+      "title": "Gut Microbiome and Digestive Health: Dietary Interventions",
+      "authors": "Gut Health Research Foundation",
+      "year": 2023,
+      "journal": "Frontiers in Nutrition"
+    },
+    {
+      "id": "src_007",
+      "title": "Light Exposure and Circadian Rhythms: Impact on Mental Health",
+      "authors": "National Institute of Mental Health",
+      "year": 2023,
+      "journal": "Mental Health Research"
+    },
+    {
+      "id": "src_008",
+      "title": "Electrolyte Balance in Human Physiology",
+      "authors": "American College of Sports Medicine",
+      "year": 2022,
+      "journal": "ACSM Health & Fitness Journal"
+    }
+  ]
+}
